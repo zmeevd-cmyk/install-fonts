@@ -11,12 +11,12 @@
   
   <!-- БЕЙДЖИ СТАТУСА -->
   
-  [![Версия](https://img.shields.io/badge/Версия-18.0-blue?style=for-the-badge&logo=windows)](https://github.com/ваш-логин/install-fonts/releases)
-  [![Скачать](https://img.shields.io/badge/СКАЧАТЬ-Install_Fonts.vbs-success?style=for-the-badge&logo=windows)](https://github.com/ваш-логин/install-fonts/releases/download/v18.0/Install_Fonts.vbs)
+  [![Версия](https://img.shields.io/badge/Версия-18.0-blue?style=for-the-badge&logo=windows)](https://github.com/zmeevd-cmyk/install-fonts/releases)
+  [![Скачать](https://img.shields.io/badge/СКАЧАТЬ-Install_Fonts.vbs-success?style=for-the-badge&logo=windows)](https://github.com/zmeevd-cmyk/install-fonts/releases/download/v18.0/Install_Fonts.vbs)
   [![Лицензия](https://img.shields.io/badge/Лицензия-MIT-green?style=for-the-badge&logo=opensource)](LICENSE)
   <br>
-  [![Windows](https://img.shields.io/badge/Windows-7_8_10_11-0078D6?style=for-the-badge&logo=windows)](https://github.com/ваш-логин/install-fonts)
-  [![VBScript](https://img.shields.io/badge/VBScript-100%25-purple?style=for-the-badge&logo=code)](https://github.com/ваш-логин/install-fonts)
+  [![Windows](https://img.shields.io/badge/Windows-7_8_10_11-0078D6?style=for-the-badge&logo=windows)](https://github.com/zmeevd-cmyk/install-fonts)
+  [![VBScript](https://img.shields.io/badge/VBScript-100%25-purple?style=for-the-badge&logo=code)](https://github.com/zmeevd-cmyk/install-fonts)
   
   <!-- ДЕМОНСТРАЦИЯ -->
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
